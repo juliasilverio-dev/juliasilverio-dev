@@ -29,9 +29,11 @@ Movida pela curiosidade, vejo cada projeto como uma oportunidade de aprendizado.
   <img src="assets/icones/github.svg" alt="GitHub" title="GitHub" height="40">
   <img src="assets/icones/figma.svg" alt="Figma" title="Figma" height="40">
   <img src="assets/icones/linux.svg" alt="Linux" title="Linux" height="40">
+  <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/CS.svg" alt="C#" title="C#" height="40" />
+  <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/DotNet.svg" alt=".NET" title=".NET" height="40" />
 </p>
 
-HTML5 · CSS3 · JavaScript · TypeScript · Python · Node.js · Express · React · Vite · Flask · PostgreSQL · MySQL · Docker · Git · GitHub · Figma · Linux.
+HTML5 · CSS3 · JavaScript · TypeScript · Python · Node.js · Express · React · Vite · Flask · PostgreSQL · MySQL · Docker · Git · GitHub · Figma · Linux · C# · .NET
 
 ## <img src="assets/decoracao/estrela.svg" alt="" width="16" height="16"> Contato
 
